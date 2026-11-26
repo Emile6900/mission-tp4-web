@@ -1,0 +1,2 @@
+Firebase et les quatre comptes sont configurés selon les informations fournies. Règles publiées par le propriétaire.
+Héberger index.html, sync.js et firebase-config.js dans un dépôt GitHub Pages séparé du TP. Les noms affichés seront publics. Ne publier aucun mot de passe. Tester avec deux comptes autorisés, puis vérifier le refus pour un compte non autorisé.

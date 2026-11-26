@@ -1,0 +1,20 @@
+{
+  "rules": {
+    "tp4": {
+      ".read": "auth != null && (auth.uid === 'Lr99U7gdLMg3u5dAqPHTVEGdbwG2' || auth.uid === 'MyCKTC2u5LZz01LlukRTn4di7gE3' || auth.uid === 'sQN9k3XZvqg1OpL7Q8eEFhgwT9t1' || auth.uid === '5CkSbt1iUGM79Xyr12PZzTiV43K3')",
+      ".write": "auth != null && (auth.uid === 'Lr99U7gdLMg3u5dAqPHTVEGdbwG2' || auth.uid === 'MyCKTC2u5LZz01LlukRTn4di7gE3' || auth.uid === 'sQN9k3XZvqg1OpL7Q8eEFhgwT9t1' || auth.uid === '5CkSbt1iUGM79Xyr12PZzTiV43K3')",
+      "$task": {
+        ".validate": "$task === '1-0' || $task === '1-1' || $task === '2-0' || $task === '3-0' || $task === '3-1' || $task === '3-2' || $task === '3-3' || $task === '3-4' || $task === '4-0' || $task === '4-1' || $task === '5-0' || $task === '6-0' || $task === '6-1' || $task === '6-2' || $task === '6-3' || $task === '7-0' || $task === '7-1' || $task === '8-0' || $task === '8-1' || $task === '8-2' || $task === '8-3' || $task === '8-4' || $task === '9-0' || $task === '10-0' || $task === '11-0' || $task === '12-0' || $task === '12-1' || $task === '12-2' || $task === '12-3' || $task === '13-0' || $task === '13-1' || $task === '13-2' || $task === '13-3' || $task === '14-0' || $task === '14-1' || $task === '15-0' || $task === '15-1' || $task === '15-2' || $task === '15-3' || $task === '16-0' || $task === '16-1'",
+        "done": {
+          ".validate": "newData.isBoolean()"
+        },
+        "owner": {
+          ".validate": "newData.val() === \"Tous\" || newData.val() === \"Émile\" || newData.val() === \"Jaune le jaune\" || newData.val() === \"Vincent\" || newData.val() === \"Nafel\""
+        },
+        "$other": {
+          ".validate": false
+        }
+      }
+    }
+  }
+}
